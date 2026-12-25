@@ -17,7 +17,7 @@ This module installs in two boxes a reverse and a forward proxy, provided by Vir
 * Local network interface is **wlp16s0**
 * Box network inerface is **enp0s8**
 
-Tune them at `Vagrantfile` to target your environment.
+Tune values at `Vagrantfile` to target your environment.
 
 Also create a new file with the name of your interface at the box and replace it inside the file too:
 
